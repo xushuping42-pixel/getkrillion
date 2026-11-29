@@ -1,6 +1,12 @@
 {
   "targetDate": "2026-11-29",
   "runAt": "2026-11-29T17:45:25.705Z",
+  "capture": "already-recorded",
+  "validation": "passed",
+  "build": "passed",
+  "deployment": "not-configured",
+  "notification": "not-configured",
+  "schedule": "enabled",
   "httpStatus": null,
   "promptCount": 7,
   "answerCounts": [
@@ -14,14 +20,8 @@
   ],
   "lastSuccessfulDate": "2026-11-29",
   "validationStep": "complete",
-  "capture": "already-recorded",
-  "validation": "passed",
   "fetchedAt": "2026-11-29T08:42:16.429Z",
   "prompts": 7,
   "answers": 36367,
-  "backfill": false,
-  "build": "not-run",
-  "deployment": "not-configured",
-  "notification": "not-configured",
-  "schedule": "enabled"
+  "backfill": false
 }
