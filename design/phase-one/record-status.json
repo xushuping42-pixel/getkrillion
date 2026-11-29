@@ -1,13 +1,7 @@
 {
   "targetDate": "2026-11-29",
-  "runAt": "2026-11-29T08:42:16.429Z",
-  "capture": "saved",
-  "validation": "passed",
-  "build": "passed",
-  "deployment": "passed",
-  "notification": "not-configured",
-  "schedule": "enabled",
-  "httpStatus": 200,
+  "runAt": "2026-11-29T17:45:25.705Z",
+  "httpStatus": null,
   "promptCount": 7,
   "answerCounts": [
     13573,
@@ -18,11 +12,16 @@
     861,
     5691
   ],
-  "lastSuccessfulDate": "2026-11-27",
+  "lastSuccessfulDate": "2026-11-29",
   "validationStep": "complete",
-  "rawResponsePrefix": "{\"date\":\"2026-11-29\",\"prompts\":[{\"id\":\"p1\",\"text\":\"Name a living reptile\",\"answers\":[{\"answer\":\"Mary River turtle\",\"aliases\":[\"Elusor macrurus\",\"punk turtle\",\"green-haired turtle\",\"Bum-breathing turtle\",\"mary turtle\",\"mary river\",\"merry river turtle\",\"mary river t\",\"may river tutrle\",\"may river turtle\",\"marry turtle\",\"mary river trutle\",\"mary river tur\",\"mary the river turtle\",\"mary tur\",\"nary river turtle\",\"maey eiver turtlr\",\"marg river turtle\",\"marry river\",\"mart river turtle\",\"mary riveer\",\"",
+  "capture": "already-recorded",
+  "validation": "passed",
   "fetchedAt": "2026-11-29T08:42:16.429Z",
   "prompts": 7,
   "answers": 36367,
-  "backfill": false
+  "backfill": false,
+  "build": "not-run",
+  "deployment": "not-configured",
+  "notification": "not-configured",
+  "schedule": "enabled"
 }
