@@ -1,18 +1,18 @@
 {
   "targetDate": "2026-12-10",
   "runAt": "2026-12-11T00:03:05.772Z",
+  "capture": "failed",
+  "validation": "not-passed",
+  "build": "passed",
+  "deployment": "not-configured",
+  "notification": "not-configured",
+  "schedule": "enabled",
   "httpStatus": 404,
   "promptCount": 0,
   "answerCounts": [],
   "lastSuccessfulDate": "2026-11-29",
   "validationStep": "http",
   "rawResponsePrefix": "<!DOCTYPE html><html data-dpl-id=\"dpl_Ac9wc1DdiJszKvmCjEXiJmgzN3xc\" lang=\"en\" class=\"vt323_26c3aa8-module__hafF8q__variable vt323_920d828b-module__nj9Loq__variable h-full antialiased\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"image\" href=\"/gen/party/puffer-0.png\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/05rzx4yxjp9lo.css?dpl=dpl_Ac9wc1DdiJszKvmCjEXiJmgzN3xc\" data-precedence=\"next\"/><link rel=\"stylesheet\" hr",
-  "capture": "failed",
-  "validation": "not-passed",
   "error": "Official reveal unavailable: HTTP 404",
-  "backfill": false,
-  "build": "not-run",
-  "deployment": "not-configured",
-  "notification": "not-configured",
-  "schedule": "enabled"
+  "backfill": false
 }
